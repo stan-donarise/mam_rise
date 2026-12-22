@@ -1,6 +1,6 @@
 {
   "name": "rise_app",
-  "version": "0.0.20261221164429",
+  "version": "0.0.20261222145213",
   "exports": {
     "node": {
       "import": "./node.mjs",
